@@ -1,0 +1,13 @@
+@startuml
+package "TSIS_01_Klim_Personal (Static Edge Bundle)" {
+  [src/index.html] --> [src/style.css] : CSS Tokens (Dark/Light)
+  [src/index.html] --> [src/app.js] : Deferred i18n & Theme State
+  [src/app.js] --> [DOM Sections (8x)] : textContent + replaceChildren
+}
+cloud "Vercel Global Edge CDN" {
+  [https://tsis01-klim-personal.vercel.app]
+}
+node "Local Playwright QA" {
+  [docs/evidence/verify_tsis01.mjs] --> [https://tsis01-klim-personal.vercel.app] : WCAG AA + i18n + Mobile Check
+}
+@enduml

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="20" y="16" width="760" height="44" rx="6" fill="#1e293b"/>
+  <text x="36" y="43" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="bold">HEADER: [KS] Yeraly Abutalifuly | Nav Links | [QAZ][RUS][ENG] [Theme]</text>
+  <rect x="20" y="76" width="420" height="160" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="36" y="106" fill="#0f172a" font-family="sans-serif" font-size="15" font-weight="bold">HERO COPY (intro)</text>
+  <text x="36" y="132" fill="#475569" font-family="sans-serif" font-size="12">Klim Systems · KBTU BSc SE</text>
+  <rect x="36" y="170" width="120" height="34" rx="6" fill="#b8142e"/>
+  <text x="48" y="192" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="bold">Explore Systems</text>
+  <rect x="456" y="76" width="324" height="160" rx="8" fill="#0b0d12" stroke="#b8142e"/>
+  <text x="476" y="156" fill="#ff7a8e" font-family="monospace" font-size="13">INLINE PIPELINE SVG DIAGRAM</text>
+  <rect x="20" y="252" width="372" height="100" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="36" y="284" fill="#0f172a" font-family="sans-serif" font-size="13" font-weight="bold">EDUCATION / SUBJECTS / ACTIVITIES</text>
+  <rect x="408" y="252" width="372" height="100" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="424" y="284" fill="#0f172a" font-family="sans-serif" font-size="13" font-weight="bold">PROJECTS GRID (QYRAN, QALQAN, Flavor Tree)</text>
+  <rect x="20" y="368" width="760" height="110" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="36" y="400" fill="#0f172a" font-family="sans-serif" font-size="13" font-weight="bold">PLANS (3-Col) · CONTACT (Email, GitHub, LinkedIn, Telegram — No Phone) · PRIVACY NOTICE</text>
+</svg>

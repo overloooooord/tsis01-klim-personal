@@ -1,0 +1,12 @@
+sequenceDiagram
+  actor User
+  participant Btn as Lang Button [data-testid="lang-kk"]
+  participant JS as app.js::applyLanguage()
+  participant DOM as HTML & Section Containers
+
+  User->>Btn: Click "ҚАЗ"
+  Btn->>JS: applyLanguage('kk')
+  JS->>DOM: Set document.documentElement.lang = 'kk'
+  JS->>DOM: Update document.title & [data-i18n] via textContent
+  JS->>DOM: Set aria-pressed="true" on lang-kk, "false" on others
+  JS->>DOM: renderLists(TRANSLATIONS.kk) via createElement/replaceChildren
