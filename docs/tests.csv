@@ -1,0 +1,7 @@
+test_id,requirement_id,description,environment,expected_result
+TC-01,FR-01,Verify all 8 data-section attributes present and visible,Local + Hosted Vercel,8/8 sections found
+TC-02,FR-02,Click lang-kk then lang-ru then lang-en and inspect html[lang] and aria-pressed,Local + Hosted Vercel,Language switches cleanly with matching copy
+TC-03,FR-03,Click theme-toggle and check data-theme attribute flip,Local + Hosted Vercel,Toggles dark <-> light
+TC-04,FR-04,Measure documentElement.scrollWidth at 375x800 viewport across all languages,Local + Hosted Vercel,scrollWidth <= 375 (0px overflow)
+TC-05,NFR-01,Compute relative luminance contrast across primary text muted text and buttons,Local + Hosted Vercel,Minimum contrast >= 4.5:1
+TC-06,NFR-02,Verify img[alt] HTTPS links zero external requests zero console errors and zero phone regex matches,Local + Hosted Vercel,0 errors 0 phone hits 0 external CDN calls
