@@ -81,7 +81,7 @@ async function verifyTarget(browser, targetName, url, isLocal) {
     const foundSections = Array.from(document.querySelectorAll('section[data-section]')).map(s => s.getAttribute('data-section'));
     const missingSections = reqSections.filter(s => !foundSections.includes(s));
     const hasSkip = !!document.querySelector('a.skip-link[href="#main"]') && !!document.getElementById('main');
-    const imgsWithoutAlt = Array.from(document.querySelectorAll('img')).filter(i => !i.getAttribute('alt') || !i.getAttribute('alt').trim()).length;
+    const imgsWithoutAlt = Array.from(document.querySelectorAll('img')).filter(i => !i.getAttribute('alt') || !i.getAttribute('alt').trim() || !i.complete || i.naturalWidth === 0).length;
     const insecureLinks = Array.from(document.querySelectorAll('a[href]')).map(a => a.getAttribute('href')).filter(h => h.startsWith('http://'));
     const bodyText = document.body.innerText;
     const phoneMatches = bodyText.match(/(?:\+7|8)[\s\-()]*(?:\d[\s\-()]*){9,10}/g) || [];

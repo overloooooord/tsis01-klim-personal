@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320">
+  <rect width="560" height="320" rx="16" fill="#0b0d12" stroke="#33394a" stroke-width="2"/>
+  <text x="28" y="40" fill="#ff7a8e" font-family="monospace" font-size="14" font-weight="bold">KLIM SYSTEMS :: DETERMINISTIC ENGINEERING CORE</text>
+  <rect x="28" y="66" width="150" height="74" rx="10" fill="#141824" stroke="#b8142e" stroke-width="2"/>
+  <text x="44" y="96" fill="#f3f5f8" font-family="sans-serif" font-size="13" font-weight="bold">Domain Specs</text>
+  <text x="44" y="118" fill="#b4bccb" font-family="monospace" font-size="11">AC1-AC6 · i18n</text>
+  <rect x="205" y="66" width="150" height="74" rx="10" fill="#141824" stroke="#475569" stroke-width="2"/>
+  <text x="221" y="96" fill="#f3f5f8" font-family="sans-serif" font-size="13" font-weight="bold">Backend &amp; AI</text>
+  <text x="221" y="118" fill="#b4bccb" font-family="monospace" font-size="11">Django · FastAPI</text>
+  <rect x="382" y="66" width="150" height="74" rx="10" fill="#141824" stroke="#15803d" stroke-width="2"/>
+  <text x="398" y="96" fill="#f3f5f8" font-family="sans-serif" font-size="13" font-weight="bold">Verified Deploy</text>
+  <text x="398" y="118" fill="#b4bccb" font-family="monospace" font-size="11">Playwright · CDN</text>
+  <path d="M178 103 L205 103 M355 103 L382 103" stroke="#ff7a8e" stroke-width="2.5"/>
+  <rect x="28" y="170" width="504" height="120" rx="10" fill="#10131c" stroke="#252a38"/>
+  <text x="46" y="198" fill="#f3f5f8" font-family="sans-serif" font-size="13" font-weight="bold">Production Telemetry &amp; Stack</text>
+  <text x="46" y="224" fill="#b4bccb" font-family="monospace" font-size="12">&gt; QYRAN · QALQAN Voice · Flavor Tree · InVision U</text>
+  <text x="46" y="248" fill="#b4bccb" font-family="monospace" font-size="12">&gt; Python · DRF · PostgreSQL · Angular · React · Docker</text>
+  <text x="46" y="272" fill="#86efac" font-family="monospace" font-size="12">STATUS: ZERO TRACKERS · WCAG AA · TRILINGUAL KK/RU/EN</text>
+</svg>
