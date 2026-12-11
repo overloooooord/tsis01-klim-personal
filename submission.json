@@ -1,0 +1,22 @@
+{
+  "course": "Software Engineering (KBTU)",
+  "assignment": "TSIS #01 — SDLC Personal Engineering Website",
+  "student_name": "Yeraly Abutalifuly",
+  "student_id": "24B03XXXX",
+  "academic_email": "e_abutalifuly@kbtu.kz",
+  "brand": "Klim Systems",
+  "repository_url": "https://github.com/overloooooord/tsis01-klim-personal",
+  "release_tag": "v1.0",
+  "live_demo_url": "https://tsis01-klim-personal.vercel.app",
+  "languages": ["kk", "ru", "en"],
+  "required_sections": [
+    "intro",
+    "education",
+    "subjects",
+    "activities",
+    "projects",
+    "plans",
+    "contact",
+    "privacy"
+  ]
+}

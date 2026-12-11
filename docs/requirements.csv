@@ -1,0 +1,8 @@
+id,category,requirement,priority,verification_method
+FR-01,Content,Render all 8 semantic data-section blocks (intro through privacy),High,DOM selector audit in Playwright
+FR-02,i18n,Support Kazakh (kk) Russian (ru) and English (en) switching via data-testid buttons,High,Click test + html lang + aria-pressed check
+FR-03,Theme,Toggle dark obsidian and high-contrast light modes cleanly,Medium,Theme button click + CSS token audit
+FR-04,Responsive,Render cleanly at 1280x800 desktop and 375x800 mobile without horizontal scroll,High,scrollWidth <= clientWidth check in Playwright
+NFR-01,Accessibility,All text/surface and button contrasts meet WCAG AA (>= 4.5:1) plus skip-link and img alt,High,Automated WCAG contrast calculator in Chromium
+NFR-02,Privacy & Security,Zero phone numbers exposed; HTTPS links only; zero innerHTML DOM sinks; zero console errors,High,Regex scan + SAST + Playwright console listener
+NFR-03,Portability,Self-contained static bundle with zero external network dependencies,Medium,Request interceptor + InfinityFree mirror copy
