@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TSIS #01 - AI Usage, Defect Remediations &amp; QA Evidence</title>
+<style>@page {
+  size: A4;
+  margin: 20mm 16mm 20mm 16mm;
+}
+
+:root {
+  --bg: #ffffff;
+  --ink: #111827;
+  --muted: #4b5563;
+  --line: #d1d5db;
+  --surface: #f8fafc;
+  --accent: #b91c1c;
+  --accent-soft: #fef2f2;
+  --code-bg: #0f172a;
+  --code-ink: #e2e8f0;
+  --pass: #15803d;
+  --pass-bg: #dcfce7;
+  --fail: #b91c1c;
+  --fail-bg: #fee2e2;
+  --warn: #b45309;
+  --warn-bg: #fef3c7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  font-size: 10.2pt;
+  line-height: 1.52;
+  margin: 0;
+  padding: 0;
+}
+
+.cover {
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--accent);
+  border-radius: 8px;
+  padding: 20px 22px;
+  background: var(--surface);
+  margin-bottom: 18px;
+  break-inside: avoid;
+}
+
+.cover .kicker {
+  font-size: 8.5pt;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.cover h1 {
+  font-size: 19pt;
+  line-height: 1.2;
+  margin: 0 0 8px 0;
+  color: #0f172a;
+}
+
+.cover .subtitle {
+  font-size: 10.5pt;
+  color: var(--muted);
+  margin: 0 0 14px 0;
+}
+
+.meta-grid {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+  font-size: 9.2pt;
+}
+
+.meta-grid td {
+  padding: 5px 8px;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: top;
+}
+
+.meta-grid td.key {
+  width: 28%;
+  font-weight: 700;
+  color: #374151;
+}
+
+h2 {
+  font-size: 13.5pt;
+  color: #0f172a;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 4px;
+  margin: 22px 0 10px 0;
+  break-after: avoid;
+}
+
+h3 {
+  font-size: 11pt;
+  color: #1f2937;
+  margin: 14px 0 6px 0;
+  break-after: avoid;
+}
+
+p {
+  margin: 0 0 8px 0;
+}
+
+ul, ol {
+  margin: 0 0 10px 0;
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 4px;
+}
+
+table.data {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0 14px 0;
+  font-size: 8.8pt;
+}
+
+table.data th {
+  background: #1e293b;
+  color: #ffffff;
+  text-align: left;
+  padding: 6px 8px;
+  font-weight: 600;
+}
+
+table.data td {
+  border: 1px solid var(--line);
+  padding: 6px 8px;
+  vertical-align: top;
+  word-break: break-word;
+}
+
+table.data tr:nth-child(even) td {
+  background: #f8fafc;
+}
+
+table.data tr {
+  break-inside: avoid;
+}
+
+.card {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 12px 14px;
+  background: #ffffff;
+  margin: 10px 0 12px 0;
+  break-inside: avoid;
+}
+
+.callout {
+  border-left: 4px solid var(--accent);
+  background: var(--accent-soft);
+  padding: 10px 12px;
+  margin: 10px 0 12px 0;
+  border-radius: 0 6px 6px 0;
+  break-inside: avoid;
+}
+
+.badge {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 8pt;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.badge.pass {
+  background: var(--pass-bg);
+  color: var(--pass);
+}
+
+.badge.fail {
+  background: var(--fail-bg);
+  color: var(--fail);
+}
+
+.badge.warn {
+  background: var(--warn-bg);
+  color: var(--warn);
+}
+
+code {
+  font-family: "JetBrains Mono", "Fira Code", monospace;
+  font-size: 8.8pt;
+  background: #f1f5f9;
+  padding: 1px 4px;
+  border-radius: 3px;
+}
+
+pre.code-block {
+  font-family: "JetBrains Mono", "Fira Code", monospace;
+  font-size: 8.2pt;
+  line-height: 1.42;
+  background: var(--code-bg);
+  color: var(--code-ink);
+  padding: 10px 12px;
+  border-radius: 6px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  margin: 8px 0 12px 0;
+  break-inside: avoid;
+}
+
+figure {
+  margin: 10px 0 14px 0;
+  text-align: center;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 8px;
+  background: #fafafa;
+  break-inside: avoid;
+}
+
+figure img {
+  max-width: 100%;
+  max-height: 430px;
+  height: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+}
+
+figcaption {
+  font-size: 8.5pt;
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+.diagram-wrap {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 10px;
+  background: #ffffff;
+  margin: 10px 0 14px 0;
+  text-align: center;
+  break-inside: avoid;
+}
+
+.page-break {
+  page-break-before: always;
+}
+</style>
+</head>
+<body>
+<div class="cover">
+  <div class="kicker">KBTU · Software Engineering · TSIS #01 AI Evidence</div>
+  <h1>TSIS #01 - AI Usage, Defect Remediations &amp; QA Evidence</h1>
+  <p class="subtitle">Exchanges 01–05, Caught Defects (Favicon 404, WCAG Crimson, innerHTML Ban) &amp; Playwright Logs</p>
+  <table class="meta-grid"><tr><td class="key">Student</td><td>Yeraly Abutalifuly (ID: 24B030973) · Thursday 12:00–15:00</td></tr><tr><td class="key">Deliverable</td><td>submission/03_AI_Evidence.pdf</td></tr><tr><td class="key">Hosted Verification</td><td>hosted.pass=True (min contrast 6.61:1)</td></tr><tr><td class="key">Repository</td><td>https://github.com/overloooooord/tsis01-klim-personal (tag v1.0)</td></tr></table>
+</div>
+
+<div class="callout">
+  <strong>AI Collaboration Verification Log:</strong> Summarizes all 5 structured engineering exchanges used to design, harden, test, and deploy <strong>TSIS #01 (Klim Systems)</strong>, including concrete defects caught by automated QA and resolved by human review.
+</div>
+<h2>1. Chronological AI Exchanges &amp; Human Review Gates</h2>
+<h3>Exchange 01</h3><pre><code># AI Exchange #01 - Planning, Requirements &amp; Semantic Contract
+
+**Prompt:** Design a static personal website SDLC package for Yeraly Abutalifuly (KBTU Software Engineering, Founder of Klim Systems) in Kazakh, Russian, and English without copying external templates or exposing any personal phone numbers.
+
+**AI Output &amp; Human Review Decision:**
+- Defined `docs/requirements.csv` (`FR-01`..`FR-04`, `NFR-01`..`NFR-03`) mapped 1:1 to `docs/tests.csv`.
+- Locked the semantic contract: 8 `data-section` blocks (`intro`..`privacy`) and `data-testid=&quot;lang-kk|ru|en&quot;` controls.
+- Rejected external icon CDNs / Google Fonts to satisfy zero-telemetry (`NFR-02`, `NFR-03`).</code></pre><h3>Exchange 02</h3><pre><code># AI Exchange #02 - Design &amp; WCAG Crimson Contrast Remediation
+
+**Prompt:** Apply the Klim Systems obsidian (`#07080b`) + crimson (`#ff2a4a`) identity while preserving WCAG AA (`&gt;= 4.5:1`) contrast across dark and light modes.
+
+**Defect Caught by Review:**
+Pure bright crimson `#ff2a4a` as button background with white text fails WCAG AA (~3.9:1), and `#ff2a4a` on dark surface sits near borderline for small text.
+
+**Human Fix Enforced:**
+Separated button fill crimson `--accent-bg: #b8142e` (`7.24:1` against `#ffffff`) from foreground highlight crimson `--accent-text: #ff7a8e` (~`7.0:1` on obsidian `#10131c`) and `#9f1239` in light mode (`~7.8:1` on `#ffffff`). Verified mathematically in Chromium via `verify_tsis01.mjs`.</code></pre><h3>Exchange 03</h3><pre><code># AI Exchange #03 - DOM XSS Prevention &amp; Trilingual State Safety
+
+**Prompt:** Implement `app.js` switching all headings, navigation labels, project cards, activities, and roadmap cards across `kk`, `ru`, and `en`.
+
+**AI Output Review Check:**
+Banned `innerHTML` for rendering list/card arrays. Enforced `document.createElement` + `textContent` + `replaceChildren(...)` inside `createPanelCard()` and `renderLists()`, while updating `document.documentElement.lang` and button `aria-pressed` states atomically.</code></pre><h3>Exchange 04</h3><pre><code># AI Exchange #04 - Privacy Hardening &amp; Zero-Phone / Zero-Leak Guard
+
+**Prompt:** Audit all visible strings, diagrams, contact links, and metadata against PII leaks or third-party trackers.
+
+**Verification Rules Enforced:**
+- Contact channels strictly limited to `mailto:e_abutalifuly@kbtu.kz`, `github.com/overloooooord`, `linkedin.com/in/eraly-abutalifuly-779817348`, and `t.me/dreamdrainer`.
+- Automated Playwright regex check (`\+?\d[\d\s\-()]{8,}`) confirms zero exposed phone digits in rendered DOM across all 3 languages.</code></pre><h3>Exchange 05</h3><pre><code># AI Exchange #05 - Cross-Environment Playwright &amp; Accessibility Verification
+
+**Prompt:** Write `docs/evidence/verify_tsis01.mjs` to verify both local static server and deployed Vercel URL on `1280x800` desktop and `375x800` mobile viewports.
+
+**Verification Gate Executed:**
+- Verified 8/8 `data-section` blocks, `kk`/`ru`/`en` switching (`&lt;html lang&gt;` + `aria-pressed`), Light/Dark toggle, `0px` horizontal overflow at `375px`, `0` console/page errors, `img[alt]`, HTTPS-only external links, `0` external CDN requests, and computed WCAG contrast &gt;= 4.5:1.</code></pre>
+
+<h2>2. Concrete Defects Caught &amp; Resolved During Verification</h2>
+<table>
+  <thead><tr><th>Defect Found</th><th>How Caught</th><th>Human Engineering Fix Applied</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Favicon 404 Console Error</strong></td><td><code>verify_tsis01.mjs</code> console error listener during local Chromium check failed on missing <code>/favicon.ico</code>.</td><td>Added zero-request inline data-URI SVG favicon (<code>KS</code> monogram) in <code>src/index.html</code>; console errors dropped to <code>0</code>.</td></tr>
+    <tr><td><strong>WCAG Contrast on Bright Crimson</strong></td><td>Contrast audit showed <code>#ff2a4a</code> button fill with white text falls below <code>4.5:1</code> AA minimum.</td><td>Split tokens into <code>--accent-bg: #b8142e</code> (<code>6.61:1</code>–<code>7.24:1</code>) and <code>--accent-text: #ff7a8e</code>; verified in Chromium.</td></tr>
+    <tr><td><strong>DOM Injection Prevention</strong></td><td>AI review policy prohibited <code>innerHTML</code> for dynamic trilingual lists.</td><td>Implemented card rendering strictly via <code>document.createElement</code>, <code>textContent</code>, and <code>replaceChildren()</code>.</td></tr>
+  </tbody>
+</table>
+
+<h2>3. Automated Verification JSON Snapshot (<code>verification_results.json</code>)</h2>
+<pre><code>{
+  &quot;local&quot;: {
+    &quot;targetName&quot;: &quot;local&quot;,
+    &quot;url&quot;: &quot;http://127.0.0.1:36199/index.html&quot;,
+    &quot;pass&quot;: true,
+    &quot;domAudit&quot;: {
+      &quot;foundCount&quot;: 8,
+      &quot;missingSections&quot;: [],
+      &quot;hasSkip&quot;: true,
+      &quot;imgsWithoutAlt&quot;: 0,
+      &quot;insecureLinks&quot;: [],
+      &quot;phoneMatches&quot;: []
+    },
+    &quot;darkContrast&quot;: {
+      &quot;h1OnCard&quot;: 16.99,
+      &quot;leadOnCard&quot;: 9.71,
+      &quot;bodyOnBg&quot;: 18.34,
+      &quot;primaryBtn&quot;: 6.61
+    },
+    &quot;lightContrast&quot;: {
+      &quot;h1OnCard&quot;: 17.74,
+      &quot;leadOnCard&quot;: 10.31,
+      &quot;bodyOnBg&quot;: 16.39,
+      &quot;primaryBtn&quot;: 6.61
+    },
+    &quot;contrastMin&quot;: 6.61,
+    &quot;langChecks&quot;: {
+      &quot;kk&quot;: {
+        &quot;htmlLang&quot;: &quot;kk&quot;,
+        &quot;pressed&quot;: &quot;true&quot;,
+        &quot;h1&quot;: &quot;Ералы Абуталифұлы - Full-Stack және AI жүйелер инженері&quot;
+      },
+      &quot;ru&quot;: {
+        &quot;htmlLang&quot;: &quot;ru&quot;,
+        &quot;pressed&quot;: &quot;true&quot;,
+        &quot;h1&quot;: &quot;Ералы Абуталифулы - Full-Stack и AI-инженер систем&quot;
+      },
+      &quot;en&quot;: {
+        &quot;htmlLang&quot;: &quot;en&quot;,
+        &quot;pressed&quot;: &quot;true&quot;,
+        &quot;h1&quot;: &quot;Yeraly Abutalifuly - Full-Stack &amp; AI Systems Engineer&quot;
+      }
+    },
+    &quot;lightThemeAttr&quot;: &quot;light&quot;,
+    &quot;mobileOverflow&quot;: {
+      &quot;kk&quot;: {
+        &quot;scrollWidth&quot;: 375,
+        &quot;clientWidth&quot;: 375,
+        &quot;overflowPx&quot;: 0
+      },
+      &quot;en&quot;: {
+        &quot;scrollWidth&quot;: 375,
+        &quot;clientWidth&quot;: 375,
+        &quot;overflowPx&quot;: 0
+      }
+    },
+    &quot;consoleErrors&quot;: [],
+    &quot;externalRequests&quot;: []
+  },
+  &quot;hosted&quot;: {
+    &quot;targetName&quot;: &quot;hosted&quot;,
+    &quot;url&quot;: &quot;https://tsis01-klim-personal.vercel.app/&quot;,
+    &quot;pass&quot;: true,
+    &quot;domAudit&quot;: {
+      &quot;foundCount&quot;: 8,
+      &quot;missingSections&quot;: [],
+      &quot;hasSkip&quot;: true,
+      &quot;imgsWithoutAlt&quot;: 0,
+      &quot;insecureLinks&quot;: [],
+      &quot;phoneMatches&quot;: []
+    },
+    &quot;darkContrast&quot;: {
+      &quot;h1OnCard&quot;: 16.99,
+      &quot;leadOnCard&quot;: 9.71,
+      &quot;bodyOnBg&quot;: 18.34,
+      &quot;primaryBtn&quot;: 6.61
+    },
+    &quot;lightContrast&quot;: {
+      &quot;h1OnCard&quot;: 17.74,
+      &quot;leadOnCard&quot;: 10.31,
+      &quot;bodyOnBg&quot;: 16.39,
+      &quot;primaryBtn&quot;: 6.61
+    },
+    &quot;contrastMin&quot;: 6.61,
+    &quot;langChecks&quot;: {
+      &quot;kk&quot;: {
+        &quot;htmlLang&quot;: &quot;kk&quot;,
+        &quot;pressed&quot;: &quot;true&quot;,
+        &quot;h1&quot;: &quot;Ералы Абуталифұлы - Full-Stack және AI жүйелер инженері&quot;
+      },
+      &quot;ru&quot;: {
+        &quot;htmlLang&quot;: &quot;ru&quot;,
+        &quot;pressed&quot;: &quot;true&quot;,
+        &quot;h1&quot;: &quot;Ералы Абуталифулы - Full-Stack и AI-инженер систем&quot;
+      },
+      &quot;en&quot;: {
+        &quot;htmlLang&quot;: &quot;en&quot;,
+        &quot;pressed&quot;: &quot;true&quot;,
+        &quot;h1&quot;: &quot;Yeraly Abutalifuly - Full-Stack &amp; AI Systems Engineer&quot;
+      }
+    },
+    &quot;lightThemeAttr&quot;: &quot;light&quot;,
+    &quot;mobileOverflow&quot;: {
+      &quot;kk&quot;: {
+        &quot;scrollWidth&quot;: 375,
+        &quot;clientWidth&quot;: 375,
+        &quot;overflowPx&quot;: 0
+      },
+      &quot;en&quot;: {
+        &quot;scrollWidth&quot;: 375,
+        &quot;clientWidth&quot;: 375,
+        &quot;overflowPx&quot;: 0
+      }
+    },
+    &quot;consoleErrors&quot;: [],
+    &quot;externalRequests&quot;: []
+  }
+}</code></pre>
+
+</body>
+</html>

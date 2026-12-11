@@ -1,7 +1,65 @@
 {
   "local": {
     "targetName": "local",
-    "url": "http://127.0.0.1:35949/index.html",
+    "url": "http://127.0.0.1:36199/index.html",
+    "pass": true,
+    "domAudit": {
+      "foundCount": 8,
+      "missingSections": [],
+      "hasSkip": true,
+      "imgsWithoutAlt": 0,
+      "insecureLinks": [],
+      "phoneMatches": []
+    },
+    "darkContrast": {
+      "h1OnCard": 16.99,
+      "leadOnCard": 9.71,
+      "bodyOnBg": 18.34,
+      "primaryBtn": 6.61
+    },
+    "lightContrast": {
+      "h1OnCard": 17.74,
+      "leadOnCard": 10.31,
+      "bodyOnBg": 16.39,
+      "primaryBtn": 6.61
+    },
+    "contrastMin": 6.61,
+    "langChecks": {
+      "kk": {
+        "htmlLang": "kk",
+        "pressed": "true",
+        "h1": "Ералы Абуталифұлы — Full-Stack және AI жүйелер инженері"
+      },
+      "ru": {
+        "htmlLang": "ru",
+        "pressed": "true",
+        "h1": "Ералы Абуталифулы — Full-Stack и AI-инженер систем"
+      },
+      "en": {
+        "htmlLang": "en",
+        "pressed": "true",
+        "h1": "Yeraly Abutalifuly — Full-Stack & AI Systems Engineer"
+      }
+    },
+    "lightThemeAttr": "light",
+    "mobileOverflow": {
+      "kk": {
+        "scrollWidth": 375,
+        "clientWidth": 375,
+        "overflowPx": 0
+      },
+      "en": {
+        "scrollWidth": 375,
+        "clientWidth": 375,
+        "overflowPx": 0
+      }
+    },
+    "consoleErrors": [],
+    "externalRequests": []
+  },
+  "hosted": {
+    "targetName": "hosted",
+    "url": "https://tsis01-klim-personal.vercel.app/",
     "pass": true,
     "domAudit": {
       "foundCount": 8,

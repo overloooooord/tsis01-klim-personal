@@ -1,4 +1,4 @@
-# AI Exchange #05 — Cross-Environment Playwright & Accessibility Verification
+# AI Exchange #05 - Cross-Environment Playwright & Accessibility Verification
 
 **Prompt:** Write `docs/evidence/verify_tsis01.mjs` to verify both local static server and deployed Vercel URL on `1280x800` desktop and `375x800` mobile viewports.
 

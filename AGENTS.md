@@ -1,4 +1,4 @@
-# AGENTS.md — TSIS #01 Klim Systems Personal Website
+# AGENTS.md - TSIS #01 Klim Systems Personal Website
 
 ## Scope & Constraints
 - Static 3-file site under `src/` (`index.html`, `style.css`, `app.js`) mirrored cleanly to `htdocs_infinityfree/` for Apache/shared hosting and deployed via Vercel (`outputDirectory: "src"`).

@@ -1,4 +1,4 @@
-# AI Exchange #04 — Privacy Hardening & Zero-Phone / Zero-Leak Guard
+# AI Exchange #04 - Privacy Hardening & Zero-Phone / Zero-Leak Guard
 
 **Prompt:** Audit all visible strings, diagrams, contact links, and metadata against PII leaks or third-party trackers.
 

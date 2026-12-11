@@ -1,4 +1,4 @@
-# Klim Systems — Personal Engineering Portfolio (TSIS #01)
+# Klim Systems - Personal Engineering Portfolio (TSIS #01)
 
 Original trilingual (`kk` / `ru` / `en`) static personal website for **Yeraly Abutalifuly** (KBTU BSc Software Engineering, Class of 2028; Founder of **Klim Systems**).
 

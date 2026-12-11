@@ -1,4 +1,4 @@
-# AI Exchange #03 — DOM XSS Prevention & Trilingual State Safety
+# AI Exchange #03 - DOM XSS Prevention & Trilingual State Safety
 
 **Prompt:** Implement `app.js` switching all headings, navigation labels, project cards, activities, and roadmap cards across `kk`, `ru`, and `en`.
 

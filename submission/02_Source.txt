@@ -1,0 +1,51 @@
+TSIS #01 - Source Code Verification Package
+===========================================
+Student: Yeraly Abutalifuly (ID: 24B030973, Thursday 12:00-15:00, e_abutalifuly@kbtu.kz)
+Brand / Theme: Klim Systems Engineering Portfolio
+GitHub Repository: https://github.com/overloooooord/tsis01-klim-personal
+Release Tag: v1.0
+Commit Hash (HEAD): 918a89d522afe07ab641e3bc41f80e5fbcfaa4a3
+
+Git Commit History:
+918a89d (HEAD -> main, tag: v1.0, origin/main) chore(submission): set Student ID 24B030973 and class slot Thu 12:00-15:00
+0e503f5 fix(ui): render hero architecture diagram via standalone src/pipeline.svg
+70fa9a4 test(qa): add Playwright WCAG contrast, i18n, mobile overflow, and zero-telemetry audit
+98533a6 feat(site): implement trilingual kk/ru/en Klim Systems dark/light personal site
+52ff453 docs(design): add sitemap, wireframes, sequence, component diagrams, and AI evidence logs
+8601278 docs(plan): define Klim Systems TSIS #01 scope, AGENTS rules, and traceability matrix
+
+Tracked Repository Files:
+.gitignore
+AGENTS.md
+LICENSES.md
+README.md
+ai/exchange-01.md
+ai/exchange-02.md
+ai/exchange-03.md
+ai/exchange-04.md
+ai/exchange-05.md
+docs/01_plan.md
+docs/02_requirements.md
+docs/03_design.md
+docs/04_implementation_verify_deploy.md
+docs/diagrams/architecture.puml
+docs/diagrams/sequence_i18n.mmd
+docs/diagrams/sitemap.mmd
+docs/diagrams/wireframe_desktop.svg
+docs/diagrams/wireframe_mobile.svg
+docs/evidence/screenshots/local_desktop_kk.png
+docs/evidence/screenshots/local_mobile_en.png
+docs/evidence/verification_results.json
+docs/evidence/verify_tsis01.mjs
+docs/requirements.csv
+docs/tests.csv
+htdocs_infinityfree/app.js
+htdocs_infinityfree/index.html
+htdocs_infinityfree/pipeline.svg
+htdocs_infinityfree/style.css
+src/app.js
+src/index.html
+src/pipeline.svg
+src/style.css
+submission.json
+vercel.json

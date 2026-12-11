@@ -1,0 +1,26 @@
+TSIS #01 - Live Hosted Demo Verification
+========================================
+Student: Yeraly Abutalifuly (ID: 24B030973, Thursday 12:00-15:00, e_abutalifuly@kbtu.kz)
+Live Vercel HTTPS URL: https://tsis01-klim-personal.vercel.app
+Static Mirror Directory: htdocs_infinityfree/
+Playwright Verification: local.pass=True (contrastMin=6.61), hosted.pass=True (contrastMin=6.61)
+375px Horizontal Overflow: kk=0px, en=0px
+Phone Regex Matches: 0
+Console Errors: 0
+
+HTTP Response Headers (curl -sSI):
+HTTP/2 200 
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 0
+cache-control: public, max-age=0, must-revalidate
+content-disposition: inline
+content-type: text/html; charset=utf-8
+date: Fri, 11 Dec 2026 11:59:05 GMT
+etag: "66bd720738441cae6a40658cb922153f"
+last-modified: Fri, 11 Dec 2026 11:59:05 GMT
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-vercel-cache: MISS
+x-vercel-id: fra1::ttmmt-1796990344878-bccf6457a955
+content-length: 7128

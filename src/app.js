@@ -12,7 +12,7 @@ const TRANSLATIONS = {
     themeBtnDark: 'Light',
     themeBtnLight: 'Dark',
     heroBadge: 'Klim Systems · BSc Software Engineering',
-    heroTitle: 'Yeraly Abutalifuly — Full-Stack & AI Systems Engineer',
+    heroTitle: 'Yeraly Abutalifuly - Full-Stack & AI Systems Engineer',
     heroLead: '3rd-year Software Engineering student at KBTU and founder of Klim Systems. I architect resilient backend platforms, AI voice/telemetry systems, and deterministic verification pipelines.',
     heroCtaPrimary: 'Explore Systems',
     heroCtaGitHub: 'GitHub Profile',
@@ -23,7 +23,7 @@ const TRANSLATIONS = {
     eduBody: 'Focused on software architecture, automated verification, distributed backend APIs, and applied AI systems engineering in Almaty, Kazakhstan.',
     eduStudioTitle: 'Klim Systems Engineering Practice',
     eduStudioRole: 'Founder & Lead Systems Architect',
-    eduStudioBody: 'Applying formal SDLC discipline—traceable requirements, clean module boundaries, and zero-dependency static/edge delivery—to production products.',
+    eduStudioBody: 'Applying formal SDLC discipline-traceable requirements, clean module boundaries, and zero-dependency static/edge delivery-to production products.',
     subjTitle: 'Core Engineering Subjects & Stack',
     actTitle: 'Hackathons, Finalist Milestones & Community',
     projTitle: 'Selected Engineering Systems',
@@ -40,10 +40,10 @@ const TRANSLATIONS = {
       { tag: 'Systems & AI', title: 'Docker, Linux & Agent Tooling', desc: 'Containerized deployments, Voice/LLM pipelines, and Telegram bot engines (Aiogram).' }
     ],
     activities: [
-      'IT FEST 2026 Astana EXPO Finalist — QYRAN drone and telemetry ecosystem.',
-      'Decentrathon 5.0 Finalist — InVision U accessible computer vision & navigation assistant.',
-      'Klim Systems Lead Architect — delivering full-cycle engineering builds and edge deployments.',
-      'KBTU Software Engineering Cohort 2028 — Software Testing, Evolution, and AI-assisted SDLC.'
+      'IT FEST 2026 Astana EXPO Finalist - QYRAN drone and telemetry ecosystem.',
+      'Decentrathon 5.0 Finalist - InVision U accessible computer vision & navigation assistant.',
+      'Klim Systems Lead Architect - delivering full-cycle engineering builds and edge deployments.',
+      'KBTU Software Engineering Cohort 2028 - Software Testing, Evolution, and AI-assisted SDLC.'
     ],
     projects: [
       { tag: 'Finalist · Expo 2026', title: 'QYRAN Platform', desc: 'Telemetry, tactical coordination, and live AI analysis engine built in Python & TypeScript.', url: 'https://github.com/overloooooord/qyran', label: 'View Repository' },
@@ -70,7 +70,7 @@ const TRANSLATIONS = {
     themeBtnDark: 'Светлая',
     themeBtnLight: 'Тёмная',
     heroBadge: 'Klim Systems · Бакалавриат Software Engineering',
-    heroTitle: 'Ералы Абуталифулы — Full-Stack и AI-инженер систем',
+    heroTitle: 'Ералы Абуталифулы - Full-Stack и AI-инженер систем',
     heroLead: 'Студент 3-го курса Software Engineering в КБТУ и основатель Klim Systems. Проектирую надёжные backend-платформы, голосовые и телеметрические AI-системы и детерминированные конвейеры верификации.',
     heroCtaPrimary: 'Смотреть проекты',
     heroCtaGitHub: 'Профиль GitHub',
@@ -81,7 +81,7 @@ const TRANSLATIONS = {
     eduBody: 'Специализация: архитектура ПО, автоматизированное тестирование, распределённые API и прикладные AI-системы в Алматы.',
     eduStudioTitle: 'Инженерная студия Klim Systems',
     eduStudioRole: 'Основатель и ведущий архитектор систем',
-    eduStudioBody: 'Применяю строгую дисциплину SDLC — трассируемые требования, чистые границы модулей и статический edge-деплой без лишних зависимостей.',
+    eduStudioBody: 'Применяю строгую дисциплину SDLC - трассируемые требования, чистые границы модулей и статический edge-деплой без лишних зависимостей.',
     subjTitle: 'Ключевые дисциплины и стек технологий',
     actTitle: 'Хакатоны, финалы и инженерная активность',
     projTitle: 'Избранные инженерные проекты',
@@ -98,10 +98,10 @@ const TRANSLATIONS = {
       { tag: 'Системы и AI', title: 'Docker, Linux и Agent Tooling', desc: 'Контейнеризация, голосовые/LLM-пайплайны и Telegram-боты на Aiogram.' }
     ],
     activities: [
-      'Финалист IT FEST 2026 Astana EXPO — экосистема телеметрии QYRAN.',
-      'Финалист Decentrathon 5.0 — ассистент компьютерного зрения InVision U.',
-      'Ведущий архитектор Klim Systems — полный цикл разработки и продакшн-деплоев.',
-      'КБТУ Software Engineering (выпуск 2028) — тестирование, эволюция ПО и верификация AI-кода.'
+      'Финалист IT FEST 2026 Astana EXPO - экосистема телеметрии QYRAN.',
+      'Финалист Decentrathon 5.0 - ассистент компьютерного зрения InVision U.',
+      'Ведущий архитектор Klim Systems - полный цикл разработки и продакшн-деплоев.',
+      'КБТУ Software Engineering (выпуск 2028) - тестирование, эволюция ПО и верификация AI-кода.'
     ],
     projects: [
       { tag: 'Финалист Expo 2026', title: 'Платформа QYRAN', desc: 'Телеметрия, координация и аналитика в реальном времени на Python и TypeScript.', url: 'https://github.com/overloooooord/qyran', label: 'Открыть репозиторий' },
@@ -128,7 +128,7 @@ const TRANSLATIONS = {
     themeBtnDark: 'Жарық',
     themeBtnLight: 'Қараңғы',
     heroBadge: 'Klim Systems · Software Engineering бакалавриаты',
-    heroTitle: 'Ералы Абуталифұлы — Full-Stack және AI жүйелер инженері',
+    heroTitle: 'Ералы Абуталифұлы - Full-Stack және AI жүйелер инженері',
     heroLead: 'ҚБТУ Software Engineering 3-курс студенті және Klim Systems негізін қалаушы. Сенімді backend платформаларды, дауыстық/телеметриялық AI жүйелерін және детерминирленген тексеру конвейерлерін жобалаймын.',
     heroCtaPrimary: 'Жобаларды көру',
     heroCtaGitHub: 'GitHub профилі',
@@ -139,7 +139,7 @@ const TRANSLATIONS = {
     eduBody: 'Алматы қаласында БҚ архитектурасы, автоматтандырылған тестілеу, таратылған API және қолданбалы AI жүйелері бойынша білім аламын.',
     eduStudioTitle: 'Klim Systems инженерлік тәжірибесі',
     eduStudioRole: 'Негізін қалаушы және жетекші жүйелік сәулетші',
-    eduStudioBody: 'Өндірістік өнімдерге қатаң SDLC тәртібін — бақыланатын талаптарды, таза модуль шекараларын және тәуелділіксіз статикалық орналастыруды қолданамын.',
+    eduStudioBody: 'Өндірістік өнімдерге қатаң SDLC тәртібін - бақыланатын талаптарды, таза модуль шекараларын және тәуелділіксіз статикалық орналастыруды қолданамын.',
     subjTitle: 'Негізгі пәндер мен технологиялық стек',
     actTitle: 'Хакатондар, финалист белестері және белсенділік',
     projTitle: 'Таңдаулы инженерлік жүйелер',
@@ -156,10 +156,10 @@ const TRANSLATIONS = {
       { tag: 'Жүйелер және AI', title: 'Docker, Linux және Agent Tooling', desc: 'Контейнерлік орналастыру, дауыстық/LLM арналары және Aiogram Telegram боттары.' }
     ],
     activities: [
-      'IT FEST 2026 Astana EXPO финалисі — QYRAN дрон және телеметрия экожүйесі.',
-      'Decentrathon 5.0 финалисі — InVision U компьютерлік көру көмекшісі.',
-      'Klim Systems жетекші сәулетшісі — толық циклді веб және edge жүйелерін жеткізу.',
-      'ҚБТУ Software Engineering 2028 легі — тестілеу, эволюция және AI-көмекші верификация.'
+      'IT FEST 2026 Astana EXPO финалисі - QYRAN дрон және телеметрия экожүйесі.',
+      'Decentrathon 5.0 финалисі - InVision U компьютерлік көру көмекшісі.',
+      'Klim Systems жетекші сәулетшісі - толық циклді веб және edge жүйелерін жеткізу.',
+      'ҚБТУ Software Engineering 2028 легі - тестілеу, эволюция және AI-көмекші верификация.'
     ],
     projects: [
       { tag: 'Expo 2026 финалисі', title: 'QYRAN платформасы', desc: 'Python және TypeScript негізіндегі телеметрия және жедел аналитика жүйесі.', url: 'https://github.com/overloooooord/qyran', label: 'Репозиторийді ашу' },

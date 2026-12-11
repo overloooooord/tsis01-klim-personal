@@ -1,4 +1,4 @@
-# AI Exchange #02 — Design & WCAG Crimson Contrast Remediation
+# AI Exchange #02 - Design & WCAG Crimson Contrast Remediation
 
 **Prompt:** Apply the Klim Systems obsidian (`#07080b`) + crimson (`#ff2a4a`) identity while preserving WCAG AA (`>= 4.5:1`) contrast across dark and light modes.
 

@@ -1,4 +1,4 @@
-# AI Exchange #01 — Planning, Requirements & Semantic Contract
+# AI Exchange #01 - Planning, Requirements & Semantic Contract
 
 **Prompt:** Design a static personal website SDLC package for Yeraly Abutalifuly (KBTU Software Engineering, Founder of Klim Systems) in Kazakh, Russian, and English without copying external templates or exposing any personal phone numbers.
 
